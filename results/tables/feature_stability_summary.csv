@@ -1,0 +1,16 @@
+Selector,K,Unique_Features,Stable_Features,Frequently_Selected
+ANOVA,10,25,1,6
+ANOVA,25,47,12,18
+ANOVA,50,90,24,35
+ANOVA,100,168,40,74
+ANOVA,200,246,157,182
+Mutual Information,10,32,0,0
+Mutual Information,25,71,1,6
+Mutual Information,50,120,3,18
+Mutual Information,100,195,24,61
+Mutual Information,200,319,95,146
+Random Forest,10,24,1,5
+Random Forest,25,55,7,11
+Random Forest,50,102,15,30
+Random Forest,100,227,29,49
+Random Forest,200,392,60,106
